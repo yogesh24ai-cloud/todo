@@ -1,0 +1,137 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EAF0FF;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: #101C45;
+    width: 90%;
+    max-width: 500px;
+
+    padding: 30px;
+    border-radius: 15px;
+    color: white;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #B8C5E8;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+
+    border: none;
+    border-radius: 8px;
+    outline: none;
+
+    font-size: 14px;
+    min-width: 0;
+}
+
+button {
+    background-color: #245FC7;
+    color: white;
+
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+.task-section h2 {
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background-color: navy;
+    color: #101C45;
+
+    padding: 12px;
+    margin-bottom: 10px;
+
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+li.completed span {
+    text-decoration: line-through;
+    color: #999999;
+}
+
+.delete-btn {
+    background-color: #E76B9C;
+}
+
+.delete-btn:hover {
+    background-color: #C93679;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #F28AB2;
+    font-size: 13px;
+}
+
+/* Responsive design */
+@media (max-width: 400px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    .input-section button {
+        width: 100%;
+    }
+}
